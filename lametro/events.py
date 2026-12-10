@@ -13,7 +13,7 @@ from PIL import Image
 from pupa.scrape import Event, Scraper
 from sentry_sdk import capture_exception, capture_message
 
-from .base import LAMetroAPIWebEventScraper
+from .base import LAMetroAPIWebEventScraper, USER_AGENT
 from .paired_event_stream import PairedEventStream
 
 try:
@@ -392,7 +392,7 @@ class LametroEventScraper(LAMetroAPIWebEventScraper, Scraper):
                 """
                 for attach in attachments:
                     url = attach["MatterAttachmentHyperlink"]
-                    response = requests.get(url)
+                    response = requests.get(url, headers={"User-Agent": USER_AGENT})
 
                     with io.BytesIO(response.content) as filestream:
                         try:
