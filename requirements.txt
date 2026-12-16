@@ -1,4 +1,4 @@
-https://github.com/opencivicdata/pupa/archive/master.zip
+pupa @ git+https://github.com/opencivicdata/pupa@468908e7ef53cba656a819f3478f8eb3cf2d6406
 https://github.com/opencivicdata/python-legistar-scraper/archive/hcg/events.zip
 https://github.com/datamade/scrapelib/archive/hcg/accept-response.zip
 django-councilmatic==3.2
